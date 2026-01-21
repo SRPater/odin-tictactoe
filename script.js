@@ -15,3 +15,7 @@ const gameboard = (function() {
 
     return { getBoard, setCell, resetBoard };
 })();
+
+const Player = (name, marker) => {
+    return { name, marker };
+};
