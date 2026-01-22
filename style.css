@@ -1,34 +1,67 @@
+/* Global styles */
 * {
+  box-sizing: border-box;
   margin: 0;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 0;
 }
 
-#container {
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   display: flex;
-  flex-direction: column;
+  justify-content: center;
   align-items: center;
-  padding: 50px;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+}
+
+/* Containers */
+#container {
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
 }
 
 #input-container {
-  margin-bottom: 50px;
   display: grid;
-  grid-template: 1fr 1fr / 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 10px;
+  margin-bottom: 30px;
 }
 
+/* Input components */
+#input-container label,
+#input-container input {
+  padding: 8px;
+}
+
+#input-container input {
+  grid-column: 2 / 4;
+}
+
+#input-container button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* Game board */
 #board {
   display: grid;
-  grid-template: repeat(3, 150px) / repeat(3, 150px);
-  border: 1px solid black;
+  grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+  gap: 5px;
+  aspect-ratio: 1 / 1;
 }
 
 .cell {
-  border: 1px solid black;
+  background: white;
+  border: 2px solid #333;
   display: flex;
-  align-items: center;
   justify-content: center;
-  font-size: 5rem;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: bold;
   cursor: pointer;
-  font-family: Verdana, sans-serif;
+}
+
+.cell:hover {
+  background-color: #e0e0e0;
 }

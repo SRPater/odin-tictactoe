@@ -7,7 +7,31 @@
   <title>Project: Tic Tac Toe</title>
 </head>
 <body>
-  <div id="container"></div>
+  <div id="container">
+    <div id="input-container">
+      <label for="player-one">Player One</label>
+      <input type="text" name="player-one" id="player-one">
+
+      <label for="player-two">Player Two</label>
+      <input type="text" name="player-two" id="player-two">
+
+      <button id="start">Start Game</button>
+      <button id="new" disabled>New Round</button>
+      <button id="reset" disabled>Reset Game</button>
+    </div>
+
+    <div id="board">
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"></div>
+    </div>
+  </div>
   <script src="script.js"></script>
 </body>
 </html>
