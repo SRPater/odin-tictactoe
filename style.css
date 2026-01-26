@@ -1,4 +1,4 @@
-/* Global styles */
+/* === Global Styles === */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -6,7 +6,7 @@
 }
 
 body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -14,36 +14,69 @@ body {
   background-color: #f0f0f0;
 }
 
-/* Containers */
+/* === Container === */
 #container {
   width: 100%;
   max-width: 500px;
   padding: 20px;
 }
 
-#input-container {
+/* === Input & Controls === */
+#controls {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
   gap: 10px;
-  margin-bottom: 30px;
+  margin-bottom: 20px;
 }
 
-/* Input components */
-#input-container label,
-#input-container input {
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  margin-bottom: 5px;
+}
+
+.input-group input {
   padding: 8px;
+  font-size: 1rem;
 }
 
-#input-container input {
-  grid-column: 2 / 4;
+.buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
-#input-container button {
+.buttons button {
   padding: 10px;
   cursor: pointer;
+  flex: 1 1 30%;
 }
 
-/* Game board */
+/* === Status, Turn & Score === */
+#info {
+  height: 60px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-weight: bold;
+}
+
+#status {
+   color: #333;
+}
+
+#turn {
+  color: #007bff;
+}
+
+#score {
+  color: #28a745;
+}
+
+/* === Game Board === */
 #board {
   display: grid;
   grid-template: repeat(3, 1fr) / repeat(3, 1fr);
@@ -57,9 +90,10 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  font-size: 2rem;
+  font-size: 2.5rem;
   font-weight: bold;
   cursor: pointer;
+  transition: background 0.2s;
 }
 
 .cell:hover {

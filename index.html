@@ -8,18 +8,41 @@
 </head>
 <body>
   <div id="container">
-    <div id="input-container">
-      <label for="player-one">Player One</label>
-      <input type="text" name="player-one" id="player-one">
+    <!-- Input & Controls -->
+    <div id="controls">
+      <div class="input-group">
+        <label for="player-one">Player One</label>
+        <input
+          type="text"
+          id="player-one"
+          name="player-one"
+          placeholder="Enter name">
+      </div>
 
-      <label for="player-two">Player Two</label>
-      <input type="text" name="player-two" id="player-two">
+      <div class="input-group">
+        <label for="player-two">Player Two</label>
+        <input
+          type="text"
+          id="player-two"
+          name="player-two"
+          placeholder="Enter name">
+      </div>
 
-      <button id="start">Start Game</button>
-      <button id="new" disabled>New Round</button>
-      <button id="reset" disabled>Reset Game</button>
+      <div class="buttons">
+        <button id="start">Start Game</button>
+        <button id="new" disabled>New Round</button>
+        <button id="reset" disabled>Reset Game</button>
+      </div>
     </div>
 
+    <!-- Status & Score -->
+    <div id="info">
+      <div id="status"></div>
+      <div id="turn"></div>
+      <div id="score"></div>
+    </div>
+
+    <!-- Game board -->
     <div id="board">
       <div class="cell"></div>
       <div class="cell"></div>
@@ -32,6 +55,7 @@
       <div class="cell"></div>
     </div>
   </div>
+
   <script src="script.js"></script>
 </body>
 </html>
